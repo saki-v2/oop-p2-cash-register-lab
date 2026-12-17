@@ -42,3 +42,5 @@ class CashRegister:
         self.total -= last["price"] * last["quantity"]
         for _ in range(last["quantity"]):
             self.items.remove(last["item"])
+
+#done 
